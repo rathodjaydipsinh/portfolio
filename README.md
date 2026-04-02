@@ -1,18 +1,6 @@
 # Portfolio
 
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jaydipsinh Rathod | Premium Portfolio</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<script src="https://unpkg.com/scrollreveal"></script>
-<style>
-  html { scroll-behavior: smooth; }
-  body { font-family: 'Poppins', sans-serif; }
-</style>
-</head>
-
 <body class="bg-gray-900 text-white">
 
 <!-- Navbar -->
