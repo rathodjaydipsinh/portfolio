@@ -1,6 +1,5 @@
-# portfolio
-[data_science_portfolio_website.html](https://github.com/user-attachments/files/26435729/data_science_portfolio_website.html)
-<!DOCTYPE html>
+# Portfolio
+
 <html lang="en">
 <head>
 <meta charset="UTF-8">
